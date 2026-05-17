@@ -1,0 +1,10 @@
+# curl examples
+
+# Move headline
+curl -X POST http://localhost:4000/api/chat -H 'Content-Type: application/json' -d '{"sessionId":"test","prompt":"Move the headline to the top","layout":{}}'
+
+# Resize artboard to 9:16
+curl -X POST http://localhost:4000/api/chat -H 'Content-Type: application/json' -d '{"sessionId":"test","prompt":"Convert layout to 9:16","layout":{}}'
+
+# Move offer badge higher
+curl -X POST http://localhost:4000/api/chat -H 'Content-Type: application/json' -d '{"sessionId":"test","prompt":"Move the offer badge higher","layout":{}}'

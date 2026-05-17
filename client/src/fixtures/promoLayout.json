@@ -1,0 +1,10 @@
+{
+  "artboard": { "width": 800, "height": 1200 },
+  "nodes": [
+    { "id": "background", "type": "shape", "nx": 0, "ny": 0, "nw": 1, "nh": 1, "fill": "#ffffff" },
+    { "id": "headline", "type": "text", "nx": 0.05, "ny": 0.05, "nw": 0.9, "nh": 0.12, "text": "Limited Time Offer", "fontSize": 32 },
+    { "id": "productImage", "type": "image", "nx": 0.1, "ny": 0.22, "nw": 0.8, "nh": 0.45 },
+    { "id": "badgeShape", "type": "shape", "nx": 0.7, "ny": 0.18, "nw": 0.22, "nh": 0.1, "fill": "#f43f5e" },
+    { "id": "badgeText", "type": "text", "nx": 0.72, "ny": 0.22, "nw": 0.18, "nh": 0.06, "text": "SALE", "fontSize": 16 }
+  ]
+}

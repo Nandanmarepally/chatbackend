@@ -1,0 +1,10 @@
+{
+  "artboard": { "width": 900, "height": 600 },
+  "nodes": [
+    { "id": "headline", "type": "text", "nx": 0.05, "ny": 0.03, "nw": 0.9, "nh": 0.1, "text": "New Arrivals", "fontSize": 30 },
+    { "id": "productImage", "type": "image", "nx": 0.05, "ny": 0.16, "nw": 0.45, "nh": 0.66 },
+    { "id": "priceTag", "type": "text", "nx": 0.55, "ny": 0.3, "nw": 0.35, "nh": 0.08, "text": "$99", "fontSize": 24 },
+    { "id": "cta", "type": "shape", "nx": 0.55, "ny": 0.55, "nw": 0.35, "nh": 0.12, "fill": "#ef4444", "name": "cta" },
+    { "id": "ctaText", "type": "text", "nx": 0.6, "ny": 0.58, "nw": 0.25, "nh": 0.06, "text": "Buy Now", "fontSize": 16 }
+  ]
+}

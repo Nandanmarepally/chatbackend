@@ -1,0 +1,22 @@
+{
+  "info": {
+    "name": "Layout Agent API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Chat transform",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"sessionId\": \"test\",\n  \"prompt\": \"Move the headline to the top\",\n  \"layout\": { /* sample layout */ }\n}"
+        },
+        "url": { "raw": "http://localhost:4000/api/chat", "protocol": "http", "host": ["localhost"], "port": "4000", "path": ["api","chat"] }
+      }
+    }
+  ]
+}

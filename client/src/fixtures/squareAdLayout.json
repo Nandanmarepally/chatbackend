@@ -1,0 +1,11 @@
+{
+  "artboard": { "width": 600, "height": 600 },
+  "nodes": [
+    { "id": "headline", "type": "text", "nx": 0.1, "ny": 0.05, "nw": 0.8, "nh": 0.12, "text": "Big Summer Sale", "fontSize": 36 },
+    { "id": "productImage", "type": "image", "nx": 0.05, "ny": 0.2, "nw": 0.6, "nh": 0.55, "name": "product" },
+    { "id": "badgeShape", "type": "shape", "nx": 0.68, "ny": 0.18, "nw": 0.18, "nh": 0.12, "fill": "#f59e0b", "name": "badge" },
+    { "id": "badgeText", "type": "text", "nx": 0.7, "ny": 0.22, "nw": 0.14, "nh": 0.06, "text": "20% OFF", "fontSize": 14 },
+    { "id": "cta", "type": "shape", "nx": 0.6, "ny": 0.78, "nw": 0.3, "nh": 0.12, "fill": "#10b981", "name": "cta" },
+    { "id": "ctaText", "type": "text", "nx": 0.65, "ny": 0.81, "nw": 0.2, "nh": 0.06, "text": "Shop Now", "fontSize": 16 }
+  ]
+}
